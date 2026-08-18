@@ -1,0 +1,5 @@
+experta
+frozendict
+streamlit
+ipywidgets
+jupyter
